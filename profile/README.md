@@ -1,4 +1,4 @@
-# 📚 Neighborhood Book Exchange
+# 📚 Community Library
 
 Borrowing and lending books with your neighbors is now easier than ever. This platform is designed to foster **intellectual excellence** by connecting communities through a shared love for reading.
 
